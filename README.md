@@ -15,8 +15,8 @@ searches, and CSV export.
 Requires Python 3.9+. No third-party libraries.
 
 ```bash
-git clone <this-repository-url>
-cd <repository-directory>
+git clone https://github.com/japandigitalworks/tokyo-condo-explorer.git
+cd tokyo-condo-explorer
 python3 analyze.py summary
 python3 analyze.py wards
 ```
@@ -91,3 +91,9 @@ https://tokyo-condo-explorer.japandigitalworks.workers.dev/?utm_source=github&ut
 - Selected subset: ward counts and medians are not market statistics.
 - Some district/station names remain in Japanese, as in the source.
 - Always verify details against official sources before making decisions.
+
+## Full version
+
+The complete Tokyo Condo Explorer (78,601 transactions, 2021-2026 Q2,
+search tool + CSV + Excel) is available for $9.99:
+https://japandigitalworks.gumroad.com/l/tokyo-condo-explorer?utm_source=github&utm_medium=referral&utm_campaign=tokyo_condo
